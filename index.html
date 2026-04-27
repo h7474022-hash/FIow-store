@@ -1,70 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar">
 <head>
 <meta charset="UTF-8">
-<title>Flow Store</title>
+<title>متجر الرسم</title>
 
 <style>
-body { font-family: Arial; background:#f0f0f0; text-align:center; }
-h1 { color:#333; }
-.product {
+body{
+  font-family: Arial;
+  background:#f5f5f5;
+  text-align:center;
+  margin:0;
+}
+
+h1{
+  font-size:40px;
+  margin-top:20px;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+
+.card{
   background:white;
-  padding:15px;
-  margin:10px;
-  display:inline-block;
-  border-radius:10px;
   width:200px;
-}
-button {
-  background:#000;
-  color:white;
-  border:none;
-  padding:8px;
-  cursor:pointer;
-}
-#cart {
-  position:fixed;
-  top:10px;
-  right:10px;
-  background:black;
-  color:white;
+  border-radius:12px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
   padding:10px;
+}
+
+.card img{
+  width:100%;
   border-radius:10px;
+}
+
+.price{
+  color:green;
+  font-weight:bold;
 }
 </style>
 
 </head>
+
 <body>
 
-<h1>🛍️ Flow Store</h1>
+<h1>🎨 متجر الرسم</h1>
 
-<div id="cart">السلة: <span id="count">0</span></div>
+<div class="container">
 
-<div class="product">
-  <h3>سماعات</h3>
-  <p>50 ريال</p>
-  <button onclick="addToCart()">أضف للسلة</button>
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>ألوان مائية</h3>
+    <p class="price">25 ريال</p>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>أقلام رسم</h3>
+    <p class="price">15 ريال</p>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>دفتر رسم</h3>
+    <p class="price">10 ريال</p>
+  </div>
+
 </div>
-
-<div class="product">
-  <h3>ساعة ذكية</h3>
-  <p>120 ريال</p>
-  <button onclick="addToCart()">أضف للسلة</button>
-</div>
-
-<div class="product">
-  <h3>جوال</h3>
-  <p>900 ريال</p>
-  <button onclick="addToCart()">أضف للسلة</button>
-</div>
-
-<script>
-let count = 0;
-function addToCart() {
-  count++;
-  document.getElementById("count").innerText = count;
-}
-</script>
 
 </body>
 </html>
